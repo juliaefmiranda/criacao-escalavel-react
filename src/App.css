@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient( #0f172a, #1e293b);
+  color: #e2e8f0;
+}
+
+.App {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 25px;
+  background-color: #0b1120;
+  border-radius: 16px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 5px;
+  font-size: 2.5rem;
+}
+
+p {
+  color: #94a3b8;
+}
+
+button {
+  width: 100%;
+  margin: 8px 0;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background-color: #334155;
+  color: white;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+button:hover {
+  background-color: #475569;
+  transform: scale(1.02);
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 15px;
+  border-radius: 8px;
+  border: none;
+  background-color: #1e293b;
+  color: white;
+}
+
+.card {
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 15px;
+  margin: 15px 0;
+  background-color: #020617;
+}
+
+.erro {
+  color: #ef4444;
+  font-weight: bold;
+}
+
+.sucesso {
+  color: #8aff6d;
+  font-weight: bold;
+}
